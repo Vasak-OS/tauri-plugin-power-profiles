@@ -1,6 +1,6 @@
 [package]
 name = "tauri-plugin-power-profiles"
-version = "2.0.0"
+version = "2.0.1"
 authors = [ "Joaquin (Pato) Decima <jdecima@vasak.net.ar>", "Vasak Group" ]
 description = "A Tauri plugin to read and change the power profile (power-profiles-daemon) over D-Bus on Linux."
 edition = "2021"
